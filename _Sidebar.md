@@ -1,7 +1,7 @@
 # Home
 
 ## Datablock Guides
-* [Creating your first level]()
+* [Creating your first level](/Datablock Guides/I'm a test)
 * [Warden objectives and You]()
 * [SMG, Shotguns and Rifles oh my]()
 * [Gotcha's and things to look out for]()
